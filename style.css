@@ -35,8 +35,8 @@ footer{max-width:var(--max);margin:auto;padding:45px 28px 60px;border-top:1px so
 .brand-logo.dhanda span{color:#8b5cf6}
 .brand-logo.msi{font-style:italic;letter-spacing:-.12em;text-transform:lowercase}
 .reel-thumb{position:relative;overflow:hidden}
-.reel-thumb:before{content:"";position:absolute;inset:-20px;background:inherit;filter:blur(14px);transform:scale(1.08);opacity:.95}
-.reel-thumb:after{content:"";position:absolute;inset:0;background:linear-gradient(135deg,rgba(8,9,12,.10),rgba(8,9,12,.42))}
+.reel-thumb:before{content:none}
+.reel-thumb:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,9,12,0) 45%,rgba(8,9,12,.30) 100%);pointer-events:none}
 .reel-thumb span{position:relative;z-index:2}
 .contact-panel{padding-bottom:90px}
 .contact-wrap{display:grid;grid-template-columns:1fr .8fr;gap:70px;align-items:end;margin-top:25px}
@@ -61,3 +61,21 @@ footer{max-width:var(--max);margin:auto;padding:45px 28px 60px;border-top:1px so
 .agency-line strong{color:#cdd1da}
 footer small strong{font-weight:700;color:#b8bdc8}
 @media(max-width:560px){.agency-tag{display:none}}
+
+/* Featured Reel thumbnails and Instagram link */
+.work-visual.visual-one{background-image:url("assets/reel-thumbnails/reel-2-4m.jpg")}
+.work-visual.visual-two{background-image:url("assets/reel-thumbnails/reel-711k.jpg")}
+.work-visual.visual-three{background-image:url("assets/reel-thumbnails/reel-191k.jpg")}
+.work-visual.visual-four{background-image:url("assets/reel-thumbnails/reel-180k.jpg")}
+.work-visual.visual-five{background-image:url("assets/reel-thumbnails/reel-176k.jpg")}
+.work-visual.reel-thumb{background-size:cover;background-position:center 28%}
+.reel-thumb span{font-size:12px;letter-spacing:.08em;background:rgba(8,9,12,.72);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:9px 12px;backdrop-filter:blur(8px)}
+.reel-thumb span b{margin-left:8px;color:#c4b5fd}
+.instagram-more{text-align:center;margin:28px 0 0;font-size:13px;color:#b9bdc7}
+.instagram-more a{display:inline-flex;align-items:center;gap:8px;padding:12px 17px;border:1px solid var(--line);border-radius:999px;transition:.25s}
+.instagram-more a:hover{border-color:rgba(139,92,246,.6);color:#fff;transform:translateY(-2px)}
+.instagram-more span{color:#c4b5fd}
+
+/* Engagement metric card: keep layout balanced with the additional verified-context metric. */
+.metric-grid .metric:last-child { min-height: 150px; }
+@media(max-width:560px){.metric-grid .metric{padding:25px 22px}}
